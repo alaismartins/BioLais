@@ -1,0 +1,1769 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BioLaís · Trilha para Biomedicina</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMzAiIGZpbGw9IiMyZjZmNWUiLz48cGF0aCBkPSJNMjIgMTIgQzMwIDIwLCAzMCAyOCwgMjIgMzYgQzE0IDQ0LCAxNCA1MiwgMjIgNjAiIHN0cm9rZT0iI2ZhZjdmMCIgc3Ryb2tlLXdpZHRoPSIzLjUiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik00MiAxMiBDMzQgMjAsIDM0IDI4LCA0MiAzNiBDNTAgNDQsIDUwIDUyLCA0MiA2MCIgc3Ryb2tlPSIjZmFmN2YwIiBzdHJva2Utd2lkdGg9IjMuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjIzIiB5MT0iMTciIHgyPSI0MSIgeTI9IjE3IiBzdHJva2U9IiNjOTdhM2QiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjIxIiB5MT0iMjgiIHgyPSI0MyIgeTI9IjI4IiBzdHJva2U9IiNjOTdhM2QiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjIxIiB5MT0iMzgiIHgyPSI0MyIgeTI9IjM4IiBzdHJva2U9IiNjOTdhM2QiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGxpbmUgeDE9IjIzIiB5MT0iNDciIHgyPSI0MSIgeTI9IjQ3IiBzdHJva2U9IiNjOTdhM2QiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF7F0;
+  --bg-soft:#F1ECDD;
+  --surface:#FFFFFF;
+  --ink:#20271F;
+  --ink-soft:#5C6B5E;
+  --ink-faint:#92998D;
+  --line:#E3DDC8;
+  --line-strong:#CFC7A9;
+  --primary:#2F6F5E;
+  --primary-deep:#1E4F42;
+  --primary-soft:#DEEAE2;
+  --primary-soft2:#EDF3EC;
+  --accent:#C97A3D;
+  --accent-soft:#F5E3CC;
+  --accent-deep:#9C5A26;
+  --danger:#B5563F;
+  --danger-soft:#F4DDD4;
+  --d1:#5C9A77;
+  --d2:#BE9A2C;
+  --d3:#CD813C;
+  --d4:#B4543F;
+  --radius-s:8px;
+  --radius-m:14px;
+  --radius-l:22px;
+  --shadow-card:0 1px 2px rgba(32,39,31,.04), 0 8px 24px -16px rgba(32,39,31,.18);
+  --shadow-pop:0 12px 32px -12px rgba(32,39,31,.28);
+  --font-display:'Fraunces', serif;
+  --font-body:'Inter', sans-serif;
+  --font-mono:'IBM Plex Mono', monospace;
+}
+
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-size:15px;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--accent-soft);}
+::-webkit-scrollbar{width:10px;height:10px;}
+::-webkit-scrollbar-track{background:transparent;}
+::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:10px;}
+
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;color:var(--ink);margin:0 0 4px;letter-spacing:-.01em;}
+h1{font-size:30px;font-weight:600;}
+h2{font-size:21px;}
+h3{font-size:16.5px;}
+p{margin:0 0 10px;color:var(--ink-soft);}
+a{color:var(--primary-deep);}
+.mono{font-family:var(--font-mono);}
+.hidden{display:none !important;}
+button{font-family:var(--font-body);cursor:pointer;}
+input,select,textarea{font-family:var(--font-body);}
+
+/* ---------- Layout shell ---------- */
+#app{display:flex;min-height:100vh;}
+
+.sidebar{
+  width:230px;flex:none;
+  background:var(--primary-deep);
+  color:#EFEAD9;
+  display:flex;flex-direction:column;
+  padding:22px 14px 18px;
+  position:sticky;top:0;height:100vh;
+}
+.brand{display:flex;align-items:center;gap:10px;padding:4px 8px 22px;}
+.brand svg{width:34px;height:34px;flex:none;}
+.brand-name{font-family:var(--font-display);font-size:18.5px;font-weight:600;color:#fff;line-height:1.15;}
+.brand-sub{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.09em;color:#B9CFC2;text-transform:uppercase;}
+
+nav.navlist{display:flex;flex-direction:column;gap:2px;margin-top:4px;}
+.navlink{
+  display:flex;align-items:center;gap:11px;
+  padding:10px 12px;border-radius:10px;
+  color:#CFE0D5;text-decoration:none;
+  font-size:13.6px;font-weight:500;
+  border:1px solid transparent;
+  background:transparent;
+  transition:background .15s, color .15s;
+  text-align:left;width:100%;
+}
+.navlink svg{width:17px;height:17px;flex:none;opacity:.92;}
+.navlink:hover{background:rgba(255,255,255,.06);color:#fff;}
+.navlink.active{background:#EFEAD9;color:var(--primary-deep);font-weight:600;}
+.navlink.active svg{opacity:1;}
+
+.sidebar-foot{
+  margin-top:auto;padding:14px 10px 2px;
+  border-top:1px solid rgba(255,255,255,.12);
+}
+.streak-pill{
+  display:flex;align-items:center;gap:8px;
+  font-family:var(--font-mono);font-size:11.5px;color:#EFEAD9;
+  background:rgba(255,255,255,.07);
+  border-radius:10px;padding:9px 10px;
+}
+.streak-flame{font-size:15px;}
+
+.main-wrap{flex:1;min-width:0;display:flex;flex-direction:column;}
+
+.topbar{
+  display:flex;align-items:center;gap:14px;
+  padding:16px 28px;
+  background:var(--bg);
+  border-bottom:1px solid var(--line);
+  position:sticky;top:0;z-index:5;
+  flex-wrap:wrap;
+}
+.topbar h1{font-size:19px;margin:0;flex:1;min-width:160px;}
+.topbar .eyebrow{
+  font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-faint);display:block;margin-bottom:2px;
+}
+
+.tagrow{display:flex;gap:10px;flex-wrap:wrap;}
+
+/* signature element: specimen tag */
+.spec-tag{
+  position:relative;
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--surface);
+  border:1px dashed var(--line-strong);
+  border-radius:7px;
+  padding:7px 13px 7px 20px;
+  font-family:var(--font-mono);
+  white-space:nowrap;
+}
+.spec-tag::before{
+  content:"";position:absolute;left:7px;top:50%;transform:translateY(-50%);
+  width:6px;height:6px;border-radius:50%;
+  background:var(--bg);border:1.5px solid var(--line-strong);
+}
+.spec-tag .tag-label{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);}
+.spec-tag .tag-value{font-size:15px;font-weight:600;color:var(--primary-deep);}
+.spec-tag .tag-unit{font-size:10px;color:var(--ink-soft);}
+.spec-tag.accent .tag-value{color:var(--accent-deep);}
+.spec-tag.accent{border-color:#E3C49C;}
+
+main#view-root{padding:24px 28px 60px;max-width:1180px;width:100%;margin:0 auto;}
+.view{animation:fadein .25s ease;}
+@keyframes fadein{from{opacity:0;transform:translateY(4px);}to{opacity:1;transform:translateY(0);}}
+
+/* ---------- generic components ---------- */
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius-m);
+  padding:20px 22px;
+  box-shadow:var(--shadow-card);
+}
+.card + .card{margin-top:16px;}
+.grid{display:grid;gap:16px;}
+.grid-2{grid-template-columns:1fr 1fr;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+@media (max-width:900px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr;}}
+
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap;}
+.section-head p{margin:2px 0 0;font-size:13.5px;}
+
+.kpi{padding:18px 20px;}
+.kpi .kpi-label{font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-faint);}
+.kpi .kpi-value{font-family:var(--font-display);font-size:30px;font-weight:600;margin-top:6px;color:var(--primary-deep);}
+.kpi .kpi-sub{font-size:12px;color:var(--ink-soft);margin-top:2px;}
+
+.btn{
+  display:inline-flex;align-items:center;gap:7px;
+  border-radius:9px;border:1px solid var(--line-strong);
+  background:var(--surface);color:var(--ink);
+  padding:9px 15px;font-size:13.3px;font-weight:600;
+  transition:transform .1s, background .15s, border-color .15s;
+}
+.btn:hover{background:var(--bg-soft);}
+.btn:active{transform:scale(.97);}
+.btn-primary{background:var(--primary);border-color:var(--primary);color:#fff;}
+.btn-primary:hover{background:var(--primary-deep);}
+.btn-ghost{border-color:transparent;background:transparent;}
+.btn-ghost:hover{background:var(--bg-soft);}
+.btn-sm{padding:6px 11px;font-size:12.3px;border-radius:7px;}
+.btn-danger{color:var(--danger);border-color:var(--danger-soft);}
+.btn-danger:hover{background:var(--danger-soft);}
+.btn[disabled]{opacity:.45;pointer-events:none;}
+
+label.field-label{display:block;font-size:12px;font-weight:600;color:var(--ink-soft);margin-bottom:6px;}
+input[type=date], input[type=number], input[type=text], select, textarea{
+  border:1px solid var(--line-strong);border-radius:8px;
+  padding:9px 11px;font-size:13.5px;color:var(--ink);background:#fff;width:100%;
+}
+textarea{resize:vertical;min-height:64px;}
+input[type=range]{width:100%;}
+.field{margin-bottom:14px;}
+.field-row{display:flex;gap:14px;flex-wrap:wrap;}
+.field-row > .field{flex:1;min-width:160px;}
+
+.chipset{display:flex;gap:7px;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line-strong);border-radius:20px;
+  padding:6px 13px;font-size:12.5px;font-weight:600;color:var(--ink-soft);
+  background:#fff;
+}
+.chip.on{background:var(--primary-soft);border-color:var(--primary);color:var(--primary-deep);}
+
+.badge{
+  display:inline-flex;align-items:center;gap:5px;
+  font-family:var(--font-mono);font-size:10.5px;font-weight:600;
+  padding:3px 9px;border-radius:6px;letter-spacing:.02em;
+}
+.badge-subj{color:#fff;}
+.badge-diff{color:#fff;}
+.badge-outline{background:transparent;border:1px solid var(--line-strong);color:var(--ink-soft);}
+
+.progress{height:9px;border-radius:6px;background:var(--bg-soft);overflow:hidden;border:1px solid var(--line);}
+.progress > span{display:block;height:100%;background:var(--primary);border-radius:6px;transition:width .4s ease;}
+
+.divider{height:1px;background:var(--line);margin:18px 0;border:none;}
+
+.empty{
+  border:1.5px dashed var(--line-strong);border-radius:var(--radius-m);
+  padding:30px 22px;text-align:center;color:var(--ink-soft);
+}
+.empty h3{margin-bottom:6px;}
+
+table.t{width:100%;border-collapse:collapse;font-size:13px;}
+table.t th{
+  text-align:left;font-family:var(--font-mono);font-size:10.3px;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--ink-faint);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line-strong);
+}
+table.t td{padding:9px 10px;border-bottom:1px solid var(--line);color:var(--ink);}
+table.t tr:last-child td{border-bottom:none;}
+table.t tr.highlight td{background:var(--primary-soft2);}
+
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:18px;flex-wrap:wrap;}
+.tabbtn{
+  padding:9px 15px;border:none;background:transparent;border-bottom:2px solid transparent;
+  font-size:13.3px;font-weight:600;color:var(--ink-soft);margin-bottom:-1px;
+}
+.tabbtn.active{color:var(--primary-deep);border-bottom-color:var(--primary);}
+.tabbtn:hover{color:var(--ink);}
+
+/* day card in cronograma */
+.day-card{
+  border:1px solid var(--line);border-radius:var(--radius-m);background:#fff;
+  padding:14px 16px;box-shadow:var(--shadow-card);
+}
+.day-card.today{border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-soft2), var(--shadow-card);}
+.day-card.rest{background:var(--bg-soft);border-style:dashed;}
+.day-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;}
+.day-date{font-family:var(--font-mono);font-size:11px;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.06em;}
+.day-weekday{font-family:var(--font-display);font-size:15.5px;font-weight:600;}
+.block-row{
+  display:flex;align-items:center;gap:10px;
+  padding:9px 10px;border-radius:9px;border:1px solid var(--line);margin-top:7px;background:var(--bg);
+}
+.block-row.done{background:var(--primary-soft2);border-color:var(--primary-soft);}
+.block-row .check{
+  width:21px;height:21px;border-radius:6px;border:1.6px solid var(--line-strong);flex:none;
+  display:flex;align-items:center;justify-content:center;background:#fff;
+}
+.block-row.done .check{background:var(--primary);border-color:var(--primary);color:#fff;}
+.block-info{flex:1;min-width:0;}
+.block-topic{font-size:13.4px;font-weight:600;color:var(--ink);}
+.block-meta{display:flex;gap:7px;align-items:center;margin-top:3px;flex-wrap:wrap;}
+
+.diff-picker{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap;}
+.diff-btn{
+  border-radius:8px;border:1.5px solid var(--line-strong);background:#fff;
+  padding:7px 11px;font-size:12px;font-weight:600;color:var(--ink-soft);font-family:var(--font-mono);
+  display:flex;align-items:center;gap:6px;
+}
+.diff-btn .dot{width:9px;height:9px;border-radius:50%;}
+.diff-btn.sel{color:#fff;border-color:transparent;}
+
+.legend-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:12.3px;color:var(--ink-soft);}
+.legend-item{display:flex;align-items:center;gap:6px;}
+.legend-dot{width:11px;height:11px;border-radius:50%;flex:none;}
+
+.banner{
+  border-radius:var(--radius-m);padding:16px 20px;display:flex;gap:14px;align-items:flex-start;
+  border:1px solid var(--line);margin-bottom:18px;
+}
+.banner.success{background:linear-gradient(135deg,#EAF4EC,#F4EFDC);border-color:#CFE3D4;}
+.banner.encourage{background:linear-gradient(135deg,#FBEFE3,#F6E6E0);border-color:#EAD2BC;}
+.banner .banner-emoji{font-size:24px;line-height:1;}
+.banner h3{margin-bottom:3px;}
+.banner p{margin:0;color:var(--ink);font-size:13.6px;}
+.banner .closeb{margin-left:auto;background:transparent;border:none;color:var(--ink-faint);font-size:18px;line-height:1;padding:2px 4px;}
+
+/* heatmap calendar */
+.heatmap{display:grid;grid-template-columns:repeat(auto-fill,minmax(13px,1fr));gap:4px;}
+.heat-cell{aspect-ratio:1;border-radius:3px;background:var(--bg-soft);border:1px solid var(--line);}
+
+/* toast */
+#toast-container{position:fixed;bottom:20px;right:20px;z-index:50;display:flex;flex-direction:column;gap:10px;align-items:flex-end;}
+.toast{
+  background:var(--ink);color:#fff;padding:11px 16px;border-radius:10px;font-size:13px;
+  box-shadow:var(--shadow-pop);max-width:300px;animation:toastin .2s ease;
+}
+@keyframes toastin{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+
+.subject-legend{display:flex;flex-wrap:wrap;gap:8px;}
+
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.bar-label{width:108px;flex:none;font-size:12.4px;font-weight:600;color:var(--ink-soft);}
+.bar-track{flex:1;height:14px;background:var(--bg-soft);border-radius:7px;overflow:hidden;border:1px solid var(--line);}
+.bar-fill{height:100%;border-radius:7px;}
+.bar-num{width:56px;flex:none;text-align:right;font-family:var(--font-mono);font-size:11.5px;color:var(--ink-soft);}
+
+.footer-note{font-size:12px;color:var(--ink-faint);margin-top:24px;text-align:center;}
+
+@media (max-width:880px){
+  .sidebar{position:fixed;left:0;bottom:0;top:auto;width:100%;height:auto;flex-direction:row;
+    overflow-x:auto;padding:8px 10px;z-index:20;border-top:1px solid rgba(255,255,255,.1);}
+  .brand{display:none;}
+  nav.navlist{flex-direction:row;gap:6px;}
+  .navlink{flex-direction:column;font-size:10px;padding:7px 9px;gap:3px;white-space:nowrap;}
+  .sidebar-foot{display:none;}
+  main#view-root{padding-bottom:90px;}
+  body{padding-bottom:0;}
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="32" cy="32" r="30" fill="#EFEAD9"/>
+        <path d="M22 12 C30 20, 30 28, 22 36 C14 44, 14 52, 22 60" stroke="#2F6F5E" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <path d="M42 12 C34 20, 34 28, 42 36 C50 44, 50 52, 42 60" stroke="#2F6F5E" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <line x1="23" y1="17" x2="41" y2="17" stroke="#C97A3D" stroke-width="3" stroke-linecap="round"/>
+        <line x1="21" y1="28" x2="43" y2="28" stroke="#C97A3D" stroke-width="3" stroke-linecap="round"/>
+        <line x1="21" y1="38" x2="43" y2="38" stroke="#C97A3D" stroke-width="3" stroke-linecap="round"/>
+        <line x1="23" y1="47" x2="41" y2="47" stroke="#C97A3D" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <div class="brand-name">BioLaís</div>
+        <div class="brand-sub">Trilha · Biomedicina</div>
+      </div>
+    </div>
+    <nav class="navlist" id="navlist"></nav>
+    <div class="sidebar-foot">
+      <div class="streak-pill"><span class="streak-flame">🔥</span><span id="streak-mini">0 dias seguidos</span></div>
+    </div>
+  </aside>
+
+  <div class="main-wrap">
+    <div class="topbar">
+      <div>
+        <span class="eyebrow" id="topbar-eyebrow">Painel</span>
+        <h1 id="topbar-title">Olá, Laís</h1>
+      </div>
+      <div class="tagrow" id="topbar-tags"></div>
+    </div>
+    <main id="view-root">
+      <section class="view" id="view-painel"></section>
+      <section class="view hidden" id="view-cronograma"></section>
+      <section class="view hidden" id="view-revisoes"></section>
+      <section class="view hidden" id="view-redacao"></section>
+      <section class="view hidden" id="view-desempenho"></section>
+      <section class="view hidden" id="view-notas"></section>
+      <section class="view hidden" id="view-config"></section>
+      <div class="footer-note">BioLaís · feito especialmente para a sua trilha rumo à Biomedicina ✦ os dados ficam salvos automaticamente</div>
+    </main>
+  </div>
+</div>
+<div id="toast-container"></div>
+
+<script>
+'use strict';
+/* ============================================================
+   BioLaís — app data & logic
+   ============================================================ */
+
+/* ---------- 1. Datas oficiais dos vestibulares (pesquisadas em jun/2026) ---------- */
+const EXAM_DATES = {
+  enemDia1: '2026-11-08',
+  enemDia2: '2026-11-15',
+  enemGabarito: '2026-11-30',
+  fuvestInscricaoFim: '2026-10-09',
+  fuvestFase1: '2026-11-01',
+  fuvestConvocacaoFase2: '2026-11-23',
+  fuvestFase2Dia1: '2026-12-06',
+  fuvestFase2Dia2: '2026-12-07',
+  fuvestChamada1: '2027-01-26',
+};
+
+/* ---------- 2. Matérias e assuntos (mapeados para o perfil ENEM + FUVEST / Biomedicina) ---------- */
+// peso = prioridade relativa na geração do cronograma (Biologia e Química lideram, por
+// serem as disciplinas mais cobradas para quem mira Ciências Biomédicas / Biomedicina)
+const SUBJECTS = [
+  { id:'bio', name:'Biologia', short:'BIO', color:'#2F6F5E', weight:5,
+    topics:[
+      'Citologia: organelas e funções','Membrana plasmática e transporte celular',
+      'Metabolismo energético: respiração celular','Fotossíntese e metabolismo vegetal',
+      'Divisão celular: mitose e meiose','Genética mendeliana e heredogramas',
+      'Genética molecular: DNA, RNA e síntese proteica','Biotecnologia e engenharia genética',
+      'Evolução biológica e especiação','Ecologia: cadeias, teias e ciclos biogeoquímicos',
+      'Fisiologia humana: circulação e sangue','Fisiologia humana: respiração e excreção',
+      'Fisiologia humana: digestão e nutrição','Sistema nervoso e endócrino',
+      'Sistema imunológico e vacinas','Microbiologia: vírus, bactérias e fungos',
+      'Histologia e embriologia animal','Saúde pública e epidemiologia'
+    ]},
+  { id:'qui', name:'Química', short:'QUI', color:'#3C7A8C', weight:5,
+    topics:[
+      'Estrutura atômica e tabela periódica','Ligações químicas e geometria molecular',
+      'Funções inorgânicas (ácidos, bases, sais, óxidos)','Estequiometria',
+      'Soluções e concentração','Termoquímica','Cinética química','Equilíbrio químico',
+      'Eletroquímica: pilhas e eletrólise','Química orgânica: hidrocarbonetos',
+      'Funções orgânicas oxigenadas e nitrogenadas','Isomeria',
+      'Bioquímica: carboidratos, lipídios e proteínas','Radioatividade'
+    ]},
+  { id:'fis', name:'Física', short:'FÍS', color:'#6772A6', weight:3,
+    topics:[
+      'Cinemática','Leis de Newton e dinâmica','Trabalho, energia e potência','Hidrostática',
+      'Termologia e termodinâmica','Óptica geométrica','Ondulatória','Eletrostática',
+      'Eletrodinâmica: circuitos e Leis de Ohm','Física moderna e biofísica'
+    ]},
+  { id:'mat', name:'Matemática', short:'MAT', color:'#8C5E83', weight:3,
+    topics:[
+      'Funções do 1º e 2º grau','Funções exponenciais e logarítmicas',
+      'Progressões aritméticas e geométricas','Estatística e análise de dados','Probabilidade',
+      'Geometria plana','Geometria espacial','Trigonometria','Análise combinatória',
+      'Matemática financeira'
+    ]},
+  { id:'lin', name:'Linguagens', short:'LIN', color:'#B98A2E', weight:3,
+    topics:[
+      'Interpretação e gêneros textuais','Coesão e coerência textual','Sintaxe: período composto',
+      'Morfologia e classes de palavras','Figuras de linguagem','Literatura: Realismo e Naturalismo',
+      'Literatura: Modernismo brasileiro','Literatura: poesia contemporânea',
+      'Obras obrigatórias da lista FUVEST','Inglês instrumental: interpretação de textos'
+    ]},
+  { id:'hum', name:'Humanas', short:'HUM', color:'#B5654A', weight:2,
+    topics:[
+      'Geografia: meio ambiente e mudanças climáticas','Geografia: geopolítica e globalização',
+      'História do Brasil: Era Vargas e República','História geral: Guerra Fria e mundo contemporâneo',
+      'Filosofia: ética e bioética','Sociologia: cidadania, saúde e direitos humanos',
+      'Atualidades: ciência, tecnologia e sociedade','Filosofia: teoria do conhecimento'
+    ]},
+];
+function subjectOf(id){ return SUBJECTS.find(s=>s.id===id); }
+
+/* ---------- 3. Banco de temas de redação (histórico real + apostas) ---------- */
+const ENEM_THEMES_HISTORY = [
+  {year:2025, theme:'Perspectivas acerca do envelhecimento na sociedade brasileira'},
+  {year:2024, theme:'Desafios para a valorização da herança africana no Brasil'},
+  {year:2023, theme:'Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil'},
+  {year:2022, theme:'Os desafios para a valorização de comunidades e povos tradicionais no Brasil'},
+  {year:2021, theme:'Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil'},
+  {year:2020, theme:'O estigma associado às doenças mentais na sociedade brasileira'},
+  {year:2019, theme:'Democratização do acesso ao cinema no Brasil'},
+];
+const FUVEST_THEMES_HISTORY = [
+  {year:2026, theme:'"O perdão é um ato que pode ser condicionado ou limitado" (dissertativa) OU carta a uma personagem hipotética justificando perdão (narrativa) — primeira edição com escolha de gênero'},
+  {year:2025, theme:'As relações sociais por meio da solidariedade'},
+  {year:2024, theme:'Educação básica e formação profissional: entre a multitarefa e a reflexão'},
+  {year:2023, theme:'Refugiados ambientais e vulnerabilidade social'},
+  {year:2015, theme:'"Camarotização" da sociedade brasileira: a segregação das classes sociais e a democracia'},
+];
+// Apostas para as próximas edições, baseadas no padrão histórico de cada banca (não são temas oficiais)
+const POSSIBLE_FUTURE_THEMES = [
+  {exam:'ENEM', theme:'Desafios para o uso ético da inteligência artificial na sociedade brasileira', why:'segue a linha de temas sociais ligados à tecnologia (já apareceu em 2018, sobre dados na internet)'},
+  {exam:'ENEM', theme:'Saúde mental de jovens e adolescentes no Brasil', why:'retoma o eixo "saúde" (2020 foi sobre estigma de doenças mentais) em um contexto pós-pandemia'},
+  {exam:'ENEM', theme:'Acesso à água potável e segurança hídrica no Brasil', why:'mudanças climáticas e meio ambiente são pauta recorrente (ligada à COP30 no Brasil)'},
+  {exam:'FUVEST', theme:'Os limites da autonomia humana diante da inteligência artificial', why:'IA já é tema "quente" em diversas bancas desde 2023/2024'},
+  {exam:'FUVEST', theme:'A relação entre ciência, fé e sociedade', why:'Fuvest gosta de temas abstratos/filosóficos com gancho social'},
+  {exam:'FUVEST', theme:'O valor do trabalho do cuidado em saúde na sociedade contemporânea', why:'conecta-se à área de Biomedicina/saúde, em linha com o estilo reflexivo da banca'},
+];
+
+/* ---------- 4. Notas de corte (pesquisadas em jun/2026 — valores de referência) ---------- */
+const CUTOFF_FUVEST_2026_BIOMED = { vagas:48, inscritos:1408, convocados2fase:209, candPorVaga:'4,35', cortes:{AC:62, EP:52, PPI:45}, escala:'0 a 90 pontos (1ª fase)' };
+const CUTOFF_FUVEST_2026_MED = { cortes:{AC:80} };
+const CUTOFF_SISU_2025_UNIFESP_BIOMED = { campus:'São Paulo', AC:793.37, LT:783.78, escala:'0 a 1000 pontos (média ponderada ENEM)' };
+
+/* ---------- 5. Dicas de estudo ---------- */
+const STUDY_TIPS = [
+  'Use repetição espaçada: revisar um assunto pouco tempo depois de aprendê-lo (e depois em intervalos cada vez maiores) fixa muito mais que reler tudo de uma vez.',
+  'Pratique "recall ativo": antes de reler a matéria, tente lembrar o conteúdo de cabeça ou resolver questões — é mais eficaz do que só reler anotações.',
+  'Divida o estudo em blocos de 25 a 50 minutos com pausas curtas (técnica Pomodoro) para manter o foco sem cansar.',
+  'Priorize Biologia e Química: são as disciplinas com maior peso para quem mira Biomedicina, tanto na 1ª fase da FUVEST quanto nas Ciências da Natureza do ENEM.',
+  'Resolva provas antigas cronometradas pelo menos uma vez por mês para se acostumar com o tempo de prova e o estilo de cada banca.',
+  'Mantenha um caderno de erros: anote toda questão errada, o motivo do erro e revise essa lista semanalmente.',
+  'Durma bem antes de estudar matérias difíceis — a consolidação da memória acontece durante o sono.',
+  'Leia as obras obrigatórias da FUVEST aos poucos, ao longo dos meses, em vez de deixar para a reta final.',
+  'Treine redação todas as semanas, mesmo sem tempo para o texto completo — fazer só o esqueleto (tese + argumentos) já ajuda muito.',
+  'Misture matérias no mesmo dia de estudo (intercalar) em vez de estudar uma só por dias seguidos — isso melhora a retenção a longo prazo.',
+];
+
+/* ---------- 6. Apelidos alternados (Lalá / Laizinha) ---------- */
+const NICKNAMES = ['Lalá','Laizinha'];
+
+/* ============================================================
+   7. Camada de persistência (window.storage) — uso pessoal, não-compartilhado
+   ============================================================ */
+const STORE_KEY = 'biolais-state-v1';
+const todayStr = () => fmtDate(new Date());
+
+function defaultState(){
+  const start = new Date();
+  const end = new Date('2026-10-30T00:00:00');
+  return {
+    config:{
+      startDate: fmtDate(start),
+      endDate: fmtDate(end),
+      dailyHours: 1.5,
+      restDays: [0], // 0=domingo
+      questionsGoal: 15,
+      essayWeekday: 6, // sábado
+      enemDate: EXAM_DATES.enemDia1,
+      fuvestDate: EXAM_DATES.fuvestFase1,
+    },
+    topics:{},        // topicId -> {status, difficulty, dateStudied, reviewedDates:[], nextReview}
+    schedule:[],       // gerado: [{date, weekday, blocks:[{id,subjectId,topicId,kind,duration,done,difficulty}]}]
+    essaySchedule:[],  // [{date, examType, theme, done, note}]
+    questionsLog:{},   // date -> count
+    meta:{
+      weeklyCongratsIdx:0, monthlyCongratsIdx:0, encourageIdx:0,
+      notifiedWeeks:[], notifiedMonths:[], encouragedWeeks:[],
+      lastSeenBannerKey:null,
+    }
+  };
+}
+
+let STATE = null;
+
+async function loadState(){
+  try{
+    const res = await window.storage.get(STORE_KEY, false);
+    if(res && res.value){
+      const parsed = JSON.parse(res.value);
+      STATE = Object.assign(defaultState(), parsed);
+      STATE.config = Object.assign(defaultState().config, parsed.config||{});
+      STATE.meta = Object.assign(defaultState().meta, parsed.meta||{});
+      STATE.topics = parsed.topics || {};
+      STATE.schedule = parsed.schedule || [];
+      STATE.essaySchedule = parsed.essaySchedule || [];
+      STATE.questionsLog = parsed.questionsLog || {};
+    } else {
+      STATE = defaultState();
+    }
+  }catch(e){
+    STATE = defaultState();
+  }
+}
+
+let saveTimer = null;
+function saveState(){
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(async ()=>{
+    try{ await window.storage.set(STORE_KEY, JSON.stringify(STATE), false); }
+    catch(e){ console.error('Falha ao salvar', e); showToast('Não consegui salvar agora — tente novamente em instantes.'); }
+  }, 180);
+}
+
+/* ============================================================
+   8. Utilidades de data
+   ============================================================ */
+function fmtDate(d){
+  const y=d.getFullYear(), m=String(d.getMonth()+1).padStart(2,'0'), day=String(d.getDate()).padStart(2,'0');
+  return `${y}-${m}-${day}`;
+}
+function parseDate(s){ const [y,m,d]=s.split('-').map(Number); return new Date(y, m-1, d); }
+function addDays(s, n){ const d=parseDate(s); d.setDate(d.getDate()+n); return fmtDate(d); }
+function diffDays(a,b){ return Math.round((parseDate(b)-parseDate(a))/86400000); }
+const WEEKDAY_NAMES = ['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+const WEEKDAY_SHORT = ['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+const MONTH_NAMES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+function fmtDateLong(s){ const d=parseDate(s); return `${d.getDate()} de ${MONTH_NAMES[d.getMonth()]}`; }
+function fmtDateShort(s){ const d=parseDate(s); return `${String(d.getDate()).padStart(2,'0')}/${String(d.getMonth()+1).padStart(2,'0')}`; }
+function weekdayOf(s){ return parseDate(s).getDay(); }
+function isoWeekKey(s){
+  const d=parseDate(s); const day=(d.getDay()+6)%7; // segunda=0
+  const monday=new Date(d); monday.setDate(d.getDate()-day);
+  return fmtDate(monday);
+}
+function monthKey(s){ const d=parseDate(s); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`; }
+function daysUntil(dateStr){ return diffDays(todayStr(), dateStr); }
+
+/* ============================================================
+   9. Apelido alternado
+   ============================================================ */
+function nextNickname(counterField){
+  const idx = STATE.meta[counterField] % NICKNAMES.length;
+  STATE.meta[counterField] = STATE.meta[counterField] + 1;
+  return NICKNAMES[idx];
+}
+
+/* ============================================================
+   10. Toast
+   ============================================================ */
+function showToast(msg){
+  const c = document.getElementById('toast-container');
+  const t = document.createElement('div');
+  t.className='toast'; t.textContent=msg;
+  c.appendChild(t);
+  setTimeout(()=>{ t.style.opacity='0'; t.style.transition='opacity .3s'; setTimeout(()=>t.remove(),300); }, 3400);
+}
+
+/* ============================================================
+   11. Geração do cronograma de estudos (flexível, por peso de matéria)
+   ============================================================ */
+function shuffle(arr){
+  const a = arr.slice();
+  for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; }
+  return a;
+}
+
+function allTopicIds(){
+  const ids=[];
+  SUBJECTS.forEach(s=> s.topics.forEach((t,i)=> ids.push(s.id+'__'+i)));
+  return ids;
+}
+
+function buildSubjectQueue(){
+  // fila ponderada: cada matéria aparece "weight" vezes, embaralhada
+  let pool=[];
+  SUBJECTS.forEach(s=>{ for(let i=0;i<s.weight;i++) pool.push(s.id); });
+  return shuffle(pool);
+}
+
+function generateSchedule(){
+  const cfg = STATE.config;
+  if(diffDays(cfg.startDate, cfg.endDate) < 0){ showToast('A data final precisa ser depois da data inicial.'); return; }
+
+  // mantém o status já estudado dos tópicos (não reseta progresso)
+  const studiedSet = new Set(Object.keys(STATE.topics).filter(k=>STATE.topics[k].status==='estudado'));
+
+  // ponteiro por matéria: lista de tópicos pendentes (não estudados), embaralhada uma vez
+  const pendingBySubject = {};
+  SUBJECTS.forEach(s=>{
+    const ids = s.topics.map((t,i)=> s.id+'__'+i).filter(id=>!studiedSet.has(id));
+    pendingBySubject[s.id] = shuffle(ids);
+  });
+  const cursors = {}; SUBJECTS.forEach(s=>cursors[s.id]=0);
+
+  let queue = buildSubjectQueue();
+  let qi = 0;
+  function nextSubjectWithTopic(){
+    let attempts = 0;
+    while(attempts < 200){
+      if(qi >= queue.length){ queue = buildSubjectQueue(); qi = 0; }
+      const sid = queue[qi]; qi++;
+      attempts++;
+      if(cursors[sid] < pendingBySubject[sid].length) return sid;
+    }
+    return null; // tudo coberto
+  }
+
+  const schedule = [];
+  let d = cfg.startDate;
+  let blockSeq = 0;
+  while(diffDays(d, cfg.endDate) >= 0){
+    const wd = weekdayOf(d);
+    const isRest = cfg.restDays.includes(wd);
+    const blocksPerDay = cfg.dailyHours < 1.4 ? 1 : 2;
+    const duration = Math.round((cfg.dailyHours / blocksPerDay) * 60);
+    const blocks = [];
+    if(!isRest){
+      for(let b=0; b<blocksPerDay; b++){
+        const sid = nextSubjectWithTopic();
+        blockSeq++;
+        if(sid){
+          const topicIdx = pendingBySubject[sid][cursors[sid]]; cursors[sid]++;
+          blocks.push({ id:'blk'+blockSeq, subjectId:sid, topicId:topicIdx, kind:'estudo', duration });
+        } else {
+          blocks.push({ id:'blk'+blockSeq, subjectId:null, topicId:null, kind:'pratica', duration });
+        }
+      }
+    }
+    schedule.push({ date:d, weekday:wd, rest:isRest, blocks });
+    d = addDays(d, 1);
+  }
+  STATE.schedule = schedule;
+  saveState();
+}
+
+function topicLabel(topicId){
+  if(!topicId) return 'Revisão livre & simulado';
+  const [sid, idx] = topicId.split('__');
+  const s = subjectOf(sid);
+  if(!s) return '—';
+  return s.topics[Number(idx)];
+}
+
+function ensureTopicEntry(topicId){
+  if(!STATE.topics[topicId]) STATE.topics[topicId] = { status:'pendente', difficulty:null, dateStudied:null, reviewedDates:[], nextReview:null };
+  return STATE.topics[topicId];
+}
+
+// intervalo (em dias) até a próxima revisão sugerida, conforme dificuldade (1 fácil .. 4 muito difícil)
+const REVIEW_BASE_INTERVAL = {1:12, 2:7, 3:4, 4:2};
+function computeNextReview(difficulty, reviewCount){
+  const base = REVIEW_BASE_INTERVAL[difficulty] || 6;
+  const factor = Math.pow(1.6, reviewCount);
+  return Math.max(1, Math.round(base * factor));
+}
+
+function markBlockStudied(dateStr, blockId, difficulty){
+  const day = STATE.schedule.find(x=>x.date===dateStr);
+  if(!day) return;
+  const block = day.blocks.find(b=>b.id===blockId);
+  if(!block) return;
+  block.done = true;
+  block.difficulty = difficulty;
+  if(block.topicId){
+    const t = ensureTopicEntry(block.topicId);
+    t.status = 'estudado';
+    t.difficulty = difficulty;
+    t.dateStudied = dateStr;
+    t.nextReview = addDays(dateStr, computeNextReview(difficulty, 0));
+  }
+  if(!STATE.questionsLog[dateStr]) STATE.questionsLog[dateStr] = 0;
+  saveState();
+}
+
+function unmarkBlock(dateStr, blockId){
+  const day = STATE.schedule.find(x=>x.date===dateStr);
+  if(!day) return;
+  const block = day.blocks.find(b=>b.id===blockId);
+  if(!block) return;
+  block.done = false;
+  const diffBefore = block.difficulty;
+  block.difficulty = null;
+  if(block.topicId && STATE.topics[block.topicId]){
+    STATE.topics[block.topicId].status = 'pendente';
+    STATE.topics[block.topicId].difficulty = null;
+    STATE.topics[block.topicId].dateStudied = null;
+    STATE.topics[block.topicId].nextReview = null;
+  }
+  saveState();
+}
+
+function markTopicReviewed(topicId, newDifficulty){
+  const t = STATE.topics[topicId];
+  if(!t) return;
+  t.reviewedDates.push(todayStr());
+  if(newDifficulty) t.difficulty = newDifficulty;
+  t.nextReview = addDays(todayStr(), computeNextReview(t.difficulty||3, t.reviewedDates.length));
+  saveState();
+}
+
+/* ============================================================
+   12. Cronograma de redação (semanal, alterna estilo ENEM/FUVEST)
+   ============================================================ */
+function generateEssaySchedule(){
+  const cfg = STATE.config;
+  const bank = shuffle([
+    ...ENEM_THEMES_HISTORY.map(t=>({examType:'ENEM', theme:t.theme+' (tema oficial '+t.year+')'})),
+    ...FUVEST_THEMES_HISTORY.map(t=>({examType:'FUVEST', theme:t.theme+' (tema oficial '+t.year+')'})),
+    ...POSSIBLE_FUTURE_THEMES.map(t=>({examType:t.exam, theme:t.theme+' (aposta de tema)'})),
+  ]);
+  // preserva o que já foi feito
+  const doneMap = {}; STATE.essaySchedule.forEach(e=>{ if(e.done) doneMap[e.date]=e; });
+
+  const result = [];
+  let d = cfg.startDate;
+  let bi = 0;
+  let alternate = 0;
+  while(diffDays(d, cfg.endDate) >= 0){
+    if(weekdayOf(d) === cfg.essayWeekday){
+      if(doneMap[d]){
+        result.push(doneMap[d]);
+      } else {
+        const pick = bank[bi % bank.length]; bi++;
+        result.push({ date:d, examType: pick.examType, theme: pick.theme, done:false, note:'' });
+      }
+    }
+    d = addDays(d, 1);
+  }
+  STATE.essaySchedule = result;
+  saveState();
+}
+
+/* ============================================================
+   13. Desempenho: status de dia/semana/mês, sequência (streak), banners
+   ============================================================ */
+function dayHasBlocks(day){ return day && !day.rest && day.blocks.length>0; }
+function dayIsComplete(day){ return dayHasBlocks(day) && day.blocks.every(b=>b.done); }
+function dayIsPast(dateStr){ return diffDays(dateStr, todayStr()) > 0; }
+
+function currentStreak(){
+  // conta, a partir de ontem (ou hoje se já concluído), quantos dias-de-estudo seguidos foram 100% concluídos
+  const days = STATE.schedule.filter(dayHasBlocks).sort((a,b)=> a.date<b.date?1:-1);
+  let streak = 0;
+  for(const day of days){
+    if(diffDays(day.date, todayStr()) < 0) continue; // dia futuro, ignora
+    if(day.date === todayStr()){
+      if(dayIsComplete(day)) streak++; else continue;
+      continue;
+    }
+    if(dayIsComplete(day)) streak++;
+    else break;
+  }
+  return streak;
+}
+
+function weeksInRange(){
+  const set = new Set();
+  STATE.schedule.filter(dayHasBlocks).forEach(d=> set.add(isoWeekKey(d.date)));
+  return Array.from(set).sort();
+}
+function weekStatus(weekStart){
+  const weekEnd = addDays(weekStart, 6);
+  const days = STATE.schedule.filter(d=> dayHasBlocks(d) && d.date>=weekStart && d.date<=weekEnd);
+  if(days.length===0) return 'vazio';
+  const lastDay = days[days.length-1].date;
+  if(!dayIsPast(lastDay) && lastDay !== todayStr()) return 'em-andamento';
+  if(diffDays(lastDay, todayStr()) <= 0 && lastDay !== todayStr()){
+    // semana ainda não totalmente decorrida
+  }
+  const allPast = days.every(d => dayIsPast(d.date) || d.date===todayStr());
+  if(!allPast) return 'em-andamento';
+  return days.every(dayIsComplete) ? 'sucesso' : 'falhou';
+}
+
+function monthsInRange(){
+  const set = new Set();
+  STATE.schedule.filter(dayHasBlocks).forEach(d=> set.add(monthKey(d.date)));
+  return Array.from(set).sort();
+}
+function monthStatus(mKey){
+  const days = STATE.schedule.filter(d=> dayHasBlocks(d) && monthKey(d.date)===mKey);
+  if(days.length===0) return 'vazio';
+  const allPast = days.every(d => dayIsPast(d.date) || d.date===todayStr());
+  if(!allPast) return 'em-andamento';
+  return days.every(dayIsComplete) ? 'sucesso' : 'falhou';
+}
+
+// retorna no máx. 1 banner pendente para mostrar (prioriza: parabéns mensal > semanal > incentivo)
+function getPendingBanner(){
+  const weeks = weeksInRange();
+  const months = monthsInRange();
+  for(const mk of months){
+    const st = monthStatus(mk);
+    if(st==='sucesso' && !STATE.meta.notifiedMonths.includes(mk)){
+      return {type:'month-success', key:mk};
+    }
+  }
+  for(const wk of weeks){
+    const st = weekStatus(wk);
+    if(st==='sucesso' && !STATE.meta.notifiedWeeks.includes(wk)){
+      return {type:'week-success', key:wk};
+    }
+  }
+  for(const wk of weeks){
+    const st = weekStatus(wk);
+    if(st==='falhou' && !STATE.meta.encouragedWeeks.includes(wk)){
+      return {type:'week-encourage', key:wk};
+    }
+  }
+  return null;
+}
+
+function dismissBanner(banner){
+  if(banner.type==='month-success') STATE.meta.notifiedMonths.push(banner.key);
+  if(banner.type==='week-success') STATE.meta.notifiedWeeks.push(banner.key);
+  if(banner.type==='week-encourage') STATE.meta.encouragedWeeks.push(banner.key);
+  saveState();
+}
+
+function bannerContent(banner){
+  if(banner.type==='month-success'){
+    const name = nextNickname('monthlyCongratsIdx'); saveState();
+    const [y,m] = banner.key.split('-');
+    return { cls:'success', emoji:'🏆', title:`Mês completo, ${name}! 🎉`,
+      text:`Você cumpriu todos os dias de estudo programados em ${MONTH_NAMES[Number(m)-1]} sem deixar nenhum passar. Isso é disciplina de quem já está pensando como futura biomédica. Continue assim, ${name}!` };
+  }
+  if(banner.type==='week-success'){
+    const name = nextNickname('weeklyCongratsIdx'); saveState();
+    return { cls:'success', emoji:'✨', title:`Semana 100% cumprida, ${name}!`,
+      text:`Você concluiu todos os dias de estudo dessa semana sem falhar nenhum. Cada semana assim te aproxima da vaga em Biomedicina. Parabéns, ${name}!` };
+  }
+  if(banner.type==='week-encourage'){
+    const name = nextNickname('encourageIdx'); saveState();
+    return { cls:'encourage', emoji:'💛', title:`Respira, ${name}.`,
+      text:`Teve uma semana em que nem tudo saiu como o planejado — e tudo bem, isso acontece com todo mundo. O importante é não desanimar: retome o cronograma de onde parou. Confia no processo, ${name}, vai dar tudo certo.` };
+  }
+  return null;
+}
+
+/* ============================================================
+   14. Navegação
+   ============================================================ */
+const ICONS = {
+  painel:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="11" width="8" height="10" rx="2"/><rect x="3" y="14" width="8" height="7" rx="2"/></svg>',
+  cronograma:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/></svg>',
+  revisoes:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 1 2.6 6.3"/><path d="M3 18v-5h5"/></svg>',
+  redacao:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20l3.6-1 11-11-2.6-2.6-11 11L4 20Z"/><path d="M13.5 6.5l2.6 2.6"/></svg>',
+  desempenho:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V9M11 19V4M18 19v-7"/></svg>',
+  notas:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12v18l-6-3-6 3V3Z"/></svg>',
+  config:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 13a7.97 7.97 0 0 0 0-2l2-1.5-2-3.4-2.4 1a8 8 0 0 0-1.7-1L15 3h-4l-.3 2.6a8 8 0 0 0-1.7 1l-2.4-1-2 3.4L6.6 11a7.97 7.97 0 0 0 0 2l-2 1.5 2 3.4 2.4-1a8 8 0 0 0 1.7 1L11 21h4l.3-2.6a8 8 0 0 0 1.7-1l2.4 1 2-3.4-2-1.5Z"/></svg>',
+};
+const NAV = [
+  {id:'painel', label:'Painel'},
+  {id:'cronograma', label:'Cronograma'},
+  {id:'revisoes', label:'Revisões'},
+  {id:'redacao', label:'Redação'},
+  {id:'desempenho', label:'Desempenho'},
+  {id:'notas', label:'Notas & Dicas'},
+  {id:'config', label:'Ajustes'},
+];
+let currentView = 'painel';
+
+function buildNav(){
+  const nav = document.getElementById('navlist');
+  nav.innerHTML = NAV.map(n=>`
+    <button class="navlink ${n.id===currentView?'active':''}" data-nav="${n.id}">
+      ${ICONS[n.id]}<span>${n.label}</span>
+    </button>`).join('');
+  nav.querySelectorAll('[data-nav]').forEach(btn=>{
+    btn.addEventListener('click', ()=> goTo(btn.dataset.nav));
+  });
+}
+
+function goTo(viewId){
+  currentView = viewId;
+  document.querySelectorAll('.view').forEach(v=> v.classList.add('hidden'));
+  document.getElementById('view-'+viewId).classList.remove('hidden');
+  buildNav();
+  renderTopbar();
+  renderView(viewId);
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+function renderView(viewId){
+  if(viewId==='painel') renderPainel();
+  if(viewId==='cronograma') renderCronograma();
+  if(viewId==='revisoes') renderRevisoes();
+  if(viewId==='redacao') renderRedacao();
+  if(viewId==='desempenho') renderDesempenho();
+  if(viewId==='notas') renderNotas();
+  if(viewId==='config') renderConfig();
+  updateStreakMini();
+}
+
+function updateStreakMini(){
+  document.getElementById('streak-mini').textContent = `${currentStreak()} dia${currentStreak()===1?'':'s'} seguidos`;
+}
+
+function renderTopbar(){
+  const titles = {
+    painel:['Painel','Olá, Laís 👋'],
+    cronograma:['Cronograma de estudos','Seu plano até a prova'],
+    revisoes:['Revisões','O que já foi estudado volta aqui'],
+    redacao:['Redação','Treino semanal + banco de temas'],
+    desempenho:['Desempenho','Seu progresso até aqui'],
+    notas:['Referência','Notas de corte & dicas de estudo'],
+    config:['Ajustes','Período, metas e preferências'],
+  };
+  const [eyebrow, title] = titles[currentView];
+  document.getElementById('topbar-eyebrow').textContent = eyebrow;
+  document.getElementById('topbar-title').textContent = title;
+
+  const dEnem = daysUntil(STATE.config.enemDate);
+  const dFuvest = daysUntil(STATE.config.fuvestDate);
+  const tags = document.getElementById('topbar-tags');
+  tags.innerHTML = `
+    <div class="spec-tag"><div><span class="tag-label">ENEM 2026</span><br><span class="tag-value">${dEnem>=0?dEnem:0}</span> <span class="tag-unit">dias</span></div></div>
+    <div class="spec-tag accent"><div><span class="tag-label">FUVEST 2027 · 1ª fase</span><br><span class="tag-value">${dFuvest>=0?dFuvest:0}</span> <span class="tag-unit">dias</span></div></div>
+  `;
+}
+
+/* ============================================================
+   15. Componentes compartilhados: card de dia / bloco de estudo
+   ============================================================ */
+const DIFF_LABELS = {1:'Fácil', 2:'Médio', 3:'Difícil', 4:'Muito difícil'};
+const DIFF_COLORS = {1:'var(--d1)', 2:'var(--d2)', 3:'var(--d3)', 4:'var(--d4)'};
+let expandedBlocks = new Set();
+
+function blockRowHtml(day, block){
+  const subj = block.subjectId ? subjectOf(block.subjectId) : null;
+  const label = block.kind==='pratica' ? 'Revisão livre & resolução de questões' : topicLabel(block.topicId);
+  const subjBadge = subj
+    ? `<span class="badge badge-subj" style="background:${subj.color}">${subj.short}</span>`
+    : `<span class="badge badge-outline">PRÁTICA</span>`;
+  const diffBadge = block.done && block.difficulty
+    ? `<span class="badge badge-diff" style="background:${DIFF_COLORS[block.difficulty]}">${DIFF_LABELS[block.difficulty]}</span>` : '';
+  const expanded = expandedBlocks.has(block.id);
+  const checkInner = block.done ? '✓' : '';
+  let diffPicker = '';
+  if(expanded && !block.done && block.kind!=='pratica'){
+    diffPicker = `<div class="diff-picker">
+      ${[1,2,3,4].map(l=>`<button class="diff-btn" data-action="pickdiff" data-date="${day.date}" data-block="${block.id}" data-level="${l}">
+        <span class="dot" style="background:${DIFF_COLORS[l]}"></span>${DIFF_LABELS[l]}</button>`).join('')}
+    </div>`;
+  }
+  return `<div class="block-row ${block.done?'done':''}" data-row="${block.id}">
+      <button class="check" data-action="togglecheck" data-date="${day.date}" data-block="${block.id}" data-kind="${block.kind}" title="${block.done?'Desmarcar':'Marcar como estudado'}">${checkInner}</button>
+      <div class="block-info">
+        <div class="block-topic">${label}</div>
+        <div class="block-meta">${subjBadge} <span class="badge badge-outline">${block.duration} min</span> ${diffBadge}</div>
+        ${diffPicker}
+      </div>
+    </div>`;
+}
+
+function dayCardHtml(day, opts){
+  opts = opts || {};
+  const isToday = day.date === todayStr();
+  const wd = WEEKDAY_NAMES[day.weekday];
+  if(day.rest){
+    return `<div class="day-card rest ${isToday?'today':''}">
+      <div class="day-head"><div><div class="day-weekday">${wd}</div><div class="day-date">${fmtDateLong(day.date)}</div></div>
+      <span class="badge badge-outline">Descanso</span></div>
+      <p style="margin:0;font-size:13px;">Dia livre no cronograma — aproveite para descansar ou revisar algo leve por conta própria.</p>
+    </div>`;
+  }
+  return `<div class="day-card ${isToday?'today':''}">
+    <div class="day-head">
+      <div><div class="day-weekday">${wd}${isToday?' · hoje':''}</div><div class="day-date">${fmtDateLong(day.date)}</div></div>
+      <span class="badge badge-outline">${day.blocks.filter(b=>b.done).length}/${day.blocks.length} feito</span>
+    </div>
+    ${day.blocks.map(b=>blockRowHtml(day,b)).join('')}
+  </div>`;
+}
+
+document.addEventListener('click', function(e){
+  const t = e.target.closest('[data-action]');
+  if(!t) return;
+  const action = t.dataset.action;
+
+  if(action==='togglecheck'){
+    const date = t.dataset.date, blockId = t.dataset.block, kind = t.dataset.kind;
+    const day = STATE.schedule.find(d=>d.date===date);
+    const block = day.blocks.find(b=>b.id===blockId);
+    if(block.done){
+      unmarkBlock(date, blockId);
+      showToast('Marcado como pendente novamente.');
+      renderView(currentView);
+    } else if(kind==='pratica'){
+      block.done = true; saveState();
+      showToast('Boa! Prática registrada.');
+      renderView(currentView);
+    } else {
+      expandedBlocks.add(blockId);
+      renderView(currentView);
+    }
+    return;
+  }
+  if(action==='pickdiff'){
+    const date=t.dataset.date, blockId=t.dataset.block, level=Number(t.dataset.level);
+    markBlockStudied(date, blockId, level);
+    expandedBlocks.delete(blockId);
+    showToast('Assunto marcado como estudado — já entrou na fila de revisão.');
+    renderView(currentView);
+    return;
+  }
+  if(action==='collapse'){
+    expandedBlocks.delete(t.dataset.block);
+    renderView(currentView);
+  }
+});
+
+/* ============================================================
+   16. VIEW: Painel
+   ============================================================ */
+function bannerHtml(){
+  const pending = getPendingBanner();
+  if(!pending) return '';
+  const c = bannerContent(pending);
+  if(!c) return '';
+  return `<div class="banner ${c.cls}" id="active-banner">
+    <div class="banner-emoji">${c.emoji}</div>
+    <div><h3>${c.title}</h3><p>${c.text}</p></div>
+    <button class="closeb" data-action="dismissbanner" data-key="${pending.key}" data-type="${pending.type}">✕</button>
+  </div>`;
+}
+
+function renderPainel(){
+  const root = document.getElementById('view-painel');
+  if(STATE.schedule.length===0){
+    root.innerHTML = `
+      ${bannerHtml()}
+      <div class="empty">
+        <h3>Seu cronograma ainda não foi criado</h3>
+        <p>Defina o período de estudos e gere sua trilha personalizada rumo à Biomedicina.</p>
+        <button class="btn btn-primary" data-action="goconfig">Criar meu cronograma</button>
+      </div>`;
+    root.querySelector('[data-action="goconfig"]').addEventListener('click', ()=>goTo('config'));
+    return;
+  }
+  const totalTopics = allTopicIds().length;
+  const studied = Object.values(STATE.topics).filter(t=>t.status==='estudado').length;
+  const pct = Math.round((studied/totalTopics)*100);
+  const today = STATE.schedule.find(d=>d.date===todayStr());
+  const qLog = STATE.questionsLog[todayStr()] || 0;
+  const qGoal = STATE.config.questionsGoal;
+
+  const upcoming = STATE.schedule.filter(d=> d.date>todayStr() && dayHasBlocks(d)).slice(0,3);
+
+  root.innerHTML = `
+    ${bannerHtml()}
+    <div class="grid grid-4">
+      <div class="card kpi"><div class="kpi-label">Assuntos estudados</div><div class="kpi-value">${studied}<span style="font-size:16px;color:var(--ink-faint)">/${totalTopics}</span></div><div class="kpi-sub">${pct}% do conteúdo coberto</div></div>
+      <div class="card kpi"><div class="kpi-label">Sequência atual</div><div class="kpi-value">🔥 ${currentStreak()}</div><div class="kpi-sub">dias seguidos sem falhar</div></div>
+      <div class="card kpi"><div class="kpi-label">Questões hoje</div><div class="kpi-value">${qLog}<span style="font-size:16px;color:var(--ink-faint)">/${qGoal}</span></div><div class="kpi-sub">meta diária de questões</div></div>
+      <div class="card kpi"><div class="kpi-label">Período do plano</div><div class="kpi-value" style="font-size:18px;">${fmtDateShort(STATE.config.startDate)} – ${fmtDateShort(STATE.config.endDate)}</div><div class="kpi-sub">ajustável a qualquer momento</div></div>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:16px;align-items:start;">
+      <div class="card">
+        <div class="section-head"><h2>Estudo de hoje</h2></div>
+        ${today ? dayCardHtml(today) : '<p>Sem dia cadastrado para hoje (fora do período do plano).</p>'}
+        <div class="field" style="margin-top:16px;">
+          <label class="field-label">Questões resolvidas hoje</label>
+          <div style="display:flex;align-items:center;gap:10px;">
+            <button class="btn btn-sm" data-action="qminus">–</button>
+            <div class="mono" style="font-size:18px;font-weight:600;min-width:30px;text-align:center;">${qLog}</div>
+            <button class="btn btn-sm" data-action="qplus">+</button>
+            <div class="progress" style="flex:1;"><span style="width:${Math.min(100,(qLog/qGoal)*100)}%;background:${qLog>=qGoal?'var(--d1)':'var(--accent)'}"></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="section-head"><h2>Próximos dias</h2></div>
+        ${upcoming.map(d=>dayCardHtml(d)).join('') || '<p>Nenhum dia futuro com estudo programado.</p>'}
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px;">
+      <div class="section-head"><h2>Datas que importam</h2><p>Pesquisadas em junho/2026 — confirme sempre no site oficial</p></div>
+      <div class="grid grid-3">
+        <div class="spec-tag" style="width:100%;"><div><span class="tag-label">ENEM · 1º dia</span><br><span class="tag-value">${fmtDateLong(EXAM_DATES.enemDia1)}</span></div></div>
+        <div class="spec-tag" style="width:100%;"><div><span class="tag-label">ENEM · 2º dia</span><br><span class="tag-value">${fmtDateLong(EXAM_DATES.enemDia2)}</span></div></div>
+        <div class="spec-tag accent" style="width:100%;"><div><span class="tag-label">FUVEST · 1ª fase</span><br><span class="tag-value">${fmtDateLong(EXAM_DATES.fuvestFase1)}</span></div></div>
+        <div class="spec-tag accent" style="width:100%;"><div><span class="tag-label">FUVEST · inscrição até</span><br><span class="tag-value">${fmtDateLong(EXAM_DATES.fuvestInscricaoFim)}</span></div></div>
+        <div class="spec-tag accent" style="width:100%;"><div><span class="tag-label">FUVEST · 2ª fase</span><br><span class="tag-value">${fmtDateLong(EXAM_DATES.fuvestFase2Dia1)} e ${fmtDateLong(EXAM_DATES.fuvestFase2Dia2)}</span></div></div>
+        <div class="spec-tag" style="width:100%;"><div><span class="tag-label">FUVEST · 1ª chamada</span><br><span class="tag-value">${fmtDateLong(EXAM_DATES.fuvestChamada1)}</span></div></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px;background:var(--primary-soft2);border-color:var(--primary-soft);">
+      <h3 style="margin-bottom:8px;">💡 Dica do dia</h3>
+      <p style="color:var(--ink);margin:0;">${STUDY_TIPS[new Date().getDate() % STUDY_TIPS.length]}</p>
+    </div>
+  `;
+
+  root.querySelector('[data-action="qplus"]').addEventListener('click', ()=>{
+    STATE.questionsLog[todayStr()] = (STATE.questionsLog[todayStr()]||0)+1; saveState(); renderPainel();
+  });
+  root.querySelector('[data-action="qminus"]').addEventListener('click', ()=>{
+    STATE.questionsLog[todayStr()] = Math.max(0,(STATE.questionsLog[todayStr()]||0)-1); saveState(); renderPainel();
+  });
+  const bn = root.querySelector('[data-action="dismissbanner"]');
+  if(bn) bn.addEventListener('click', ()=>{
+    dismissBanner({type:bn.dataset.type, key:bn.dataset.key});
+    renderPainel();
+  });
+}
+
+/* ============================================================
+   17. VIEW: Cronograma de estudos
+   ============================================================ */
+let cronoWeekStart = null;
+
+function weekDaysFrom(mondayStr){
+  const arr=[];
+  for(let i=0;i<7;i++){
+    const ds = addDays(mondayStr, i);
+    const found = STATE.schedule.find(d=>d.date===ds);
+    arr.push(found || {date:ds, weekday:weekdayOf(ds), rest:true, blocks:[]});
+  }
+  return arr;
+}
+
+function legendHtml(){
+  return `<div class="card">
+    <div class="legend-row">
+      <strong style="color:var(--ink);font-size:12.3px;">Matérias:</strong>
+      ${SUBJECTS.map(s=>`<span class="legend-item"><span class="legend-dot" style="background:${s.color}"></span>${s.name}</span>`).join('')}
+    </div>
+    <div class="legend-row" style="margin-top:10px;">
+      <strong style="color:var(--ink);font-size:12.3px;">Dificuldade (definida por você ao concluir um assunto):</strong>
+      ${[1,2,3,4].map(l=>`<span class="legend-item"><span class="legend-dot" style="background:${DIFF_COLORS[l]}"></span>${l} · ${DIFF_LABELS[l]}</span>`).join('')}
+    </div>
+  </div>`;
+}
+
+function renderCronograma(){
+  const root = document.getElementById('view-cronograma');
+  if(STATE.schedule.length===0){
+    root.innerHTML = `<div class="empty"><h3>Nenhum cronograma ainda</h3><p>Vá em Ajustes para definir o período e gerar sua trilha de estudos.</p>
+      <button class="btn btn-primary" data-action="goconfig2">Ir para Ajustes</button></div>`;
+    root.querySelector('[data-action="goconfig2"]').addEventListener('click', ()=>goTo('config'));
+    return;
+  }
+  if(!cronoWeekStart) cronoWeekStart = isoWeekKey(todayStr());
+  // garante que a semana exibida esteja dentro do intervalo do plano
+  if(cronoWeekStart < isoWeekKey(STATE.config.startDate)) cronoWeekStart = isoWeekKey(STATE.config.startDate);
+
+  const days = weekDaysFrom(cronoWeekStart);
+  const totalTopics = allTopicIds().length;
+  const studied = Object.values(STATE.topics).filter(t=>t.status==='estudado').length;
+
+  const subjectStats = SUBJECTS.map(s=>{
+    const total = s.topics.length;
+    const done = s.topics.filter((t,i)=> STATE.topics[s.id+'__'+i]?.status==='estudado').length;
+    return {s, total, done};
+  });
+
+  root.innerHTML = `
+    <div class="card">
+      <div class="section-head">
+        <h2>Plano de ${fmtDateShort(STATE.config.startDate)} a ${fmtDateShort(STATE.config.endDate)}</h2>
+        <button class="btn btn-sm" data-action="goconfig3">Ajustar período</button>
+      </div>
+      <div class="progress"><span style="width:${Math.round((studied/totalTopics)*100)}%"></span></div>
+      <p style="margin-top:8px;font-size:12.5px;">${studied} de ${totalTopics} assuntos concluídos (${Math.round((studied/totalTopics)*100)}%)</p>
+      <div style="margin-top:10px;">
+        ${subjectStats.map(x=>`<div class="bar-row">
+          <div class="bar-label">${x.s.name}</div>
+          <div class="bar-track"><div class="bar-fill" style="width:${Math.round((x.done/x.total)*100)}%;background:${x.s.color}"></div></div>
+          <div class="bar-num">${x.done}/${x.total}</div>
+        </div>`).join('')}
+      </div>
+    </div>
+
+    ${legendHtml()}
+
+    <div class="card" style="margin-top:16px;">
+      <div class="section-head">
+        <h2>Semana de ${fmtDateShort(cronoWeekStart)} a ${fmtDateShort(addDays(cronoWeekStart,6))}</h2>
+        <div class="chipset">
+          <button class="btn btn-sm" data-action="weekprev">← Semana anterior</button>
+          <button class="btn btn-sm" data-action="weektoday">Hoje</button>
+          <button class="btn btn-sm" data-action="weeknext">Próxima semana →</button>
+        </div>
+      </div>
+      <div class="grid grid-2">
+        ${days.map(d=>dayCardHtml(d)).join('')}
+      </div>
+    </div>
+  `;
+
+  root.querySelector('[data-action="goconfig3"]').addEventListener('click', ()=>goTo('config'));
+  root.querySelector('[data-action="weekprev"]').addEventListener('click', ()=>{ cronoWeekStart=addDays(cronoWeekStart,-7); renderCronograma(); });
+  root.querySelector('[data-action="weeknext"]').addEventListener('click', ()=>{ cronoWeekStart=addDays(cronoWeekStart,7); renderCronograma(); });
+  root.querySelector('[data-action="weektoday"]').addEventListener('click', ()=>{ cronoWeekStart=isoWeekKey(todayStr()); renderCronograma(); });
+}
+
+/* ============================================================
+   18. VIEW: Revisões
+   ============================================================ */
+let revFilter = 'atrasadas';
+
+function studiedTopicsList(){
+  return Object.keys(STATE.topics)
+    .filter(id => STATE.topics[id].status==='estudado')
+    .map(id => ({ id, ...STATE.topics[id] }))
+    .sort((a,b)=> (a.nextReview||'').localeCompare(b.nextReview||''));
+}
+
+function reviewItemHtml(item){
+  const [sid] = item.id.split('__');
+  const subj = subjectOf(sid);
+  const overdue = diffDays(todayStr(), item.nextReview) < 0;
+  const dueIn = diffDays(todayStr(), item.nextReview);
+  const expanded = expandedBlocks.has('rev-'+item.id);
+  let picker = '';
+  if(expanded){
+    picker = `<div class="diff-picker">
+      ${[1,2,3,4].map(l=>`<button class="diff-btn ${l===item.difficulty?'sel':''}" style="${l===item.difficulty?`background:${DIFF_COLORS[l]}`:''}" data-action="reviewpick" data-topic="${item.id}" data-level="${l}">
+        <span class="dot" style="background:${DIFF_COLORS[l]}"></span>${DIFF_LABELS[l]}</button>`).join('')}
+    </div>`;
+  }
+  return `<div class="block-row" style="${overdue?'border-color:var(--danger-soft);background:var(--danger-soft);':''}">
+    <div class="block-info">
+      <div class="block-topic">${topicLabel(item.id)}</div>
+      <div class="block-meta">
+        <span class="badge badge-subj" style="background:${subj.color}">${subj.short}</span>
+        <span class="badge badge-diff" style="background:${DIFF_COLORS[item.difficulty]}">${DIFF_LABELS[item.difficulty]}</span>
+        <span class="badge badge-outline">estudado em ${fmtDateShort(item.dateStudied)}</span>
+        <span class="badge badge-outline">${item.reviewedDates.length} revisão(ões)</span>
+        <span class="badge ${overdue?'badge-diff':'badge-outline'}" ${overdue?`style="background:var(--danger)"`:''}>${overdue?`atrasada ${Math.abs(dueIn)}d`:`revisar em ${dueIn}d (${fmtDateShort(item.nextReview)})`}</span>
+      </div>
+      ${picker}
+    </div>
+    <button class="btn btn-sm" data-action="${expanded?'collapserev':'openrev'}" data-topic="${item.id}">${expanded?'Fechar':'Marcar revisado'}</button>
+  </div>`;
+}
+
+function renderRevisoes(){
+  const root = document.getElementById('view-revisoes');
+  const all = studiedTopicsList();
+  if(all.length===0){
+    root.innerHTML = `<div class="empty"><h3>Ainda não há nada para revisar</h3><p>Assim que você marcar assuntos como estudados no Cronograma, eles aparecem aqui automaticamente, com data sugerida de revisão.</p></div>`;
+    return;
+  }
+  const overdueCount = all.filter(i=> diffDays(todayStr(), i.nextReview) < 0).length;
+  const soonCount = all.filter(i=> { const d=diffDays(todayStr(), i.nextReview); return d>=0 && d<=7; }).length;
+  const reviewedThisWeek = all.reduce((acc,i)=> acc + i.reviewedDates.filter(d=> isoWeekKey(d)===isoWeekKey(todayStr())).length, 0);
+
+  let list = all;
+  if(revFilter==='atrasadas') list = all.filter(i=> diffDays(todayStr(), i.nextReview) < 0);
+  if(revFilter==='proximas') list = all.filter(i=> { const d=diffDays(todayStr(), i.nextReview); return d>=0 && d<=7; });
+
+  root.innerHTML = `
+    <div class="grid grid-3">
+      <div class="card kpi"><div class="kpi-label">Atrasadas</div><div class="kpi-value" style="color:var(--danger)">${overdueCount}</div><div class="kpi-sub">precisam de atenção</div></div>
+      <div class="card kpi"><div class="kpi-label">Próximos 7 dias</div><div class="kpi-value">${soonCount}</div><div class="kpi-sub">revisões chegando</div></div>
+      <div class="card kpi"><div class="kpi-label">Revisadas esta semana</div><div class="kpi-value">${reviewedThisWeek}</div><div class="kpi-sub">continue assim</div></div>
+    </div>
+    <div class="card" style="margin-top:16px;">
+      <div class="tabs">
+        <button class="tabbtn ${revFilter==='atrasadas'?'active':''}" data-action="revtab" data-f="atrasadas">Atrasadas (${overdueCount})</button>
+        <button class="tabbtn ${revFilter==='proximas'?'active':''}" data-action="revtab" data-f="proximas">Próximos 7 dias (${soonCount})</button>
+        <button class="tabbtn ${revFilter==='todas'?'active':''}" data-action="revtab" data-f="todas">Todas (${all.length})</button>
+      </div>
+      ${list.length ? list.map(reviewItemHtml).join('') : '<p>Nada por aqui nesse filtro — bom sinal!</p>'}
+    </div>
+  `;
+  root.querySelectorAll('[data-action="revtab"]').forEach(b=> b.addEventListener('click', ()=>{ revFilter=b.dataset.f; renderRevisoes(); }));
+  root.querySelectorAll('[data-action="openrev"]').forEach(b=> b.addEventListener('click', ()=>{ expandedBlocks.add('rev-'+b.dataset.topic); renderRevisoes(); }));
+  root.querySelectorAll('[data-action="collapserev"]').forEach(b=> b.addEventListener('click', ()=>{ expandedBlocks.delete('rev-'+b.dataset.topic); renderRevisoes(); }));
+  root.querySelectorAll('[data-action="reviewpick"]').forEach(b=> b.addEventListener('click', ()=>{
+    markTopicReviewed(b.dataset.topic, Number(b.dataset.level));
+    expandedBlocks.delete('rev-'+b.dataset.topic);
+    showToast('Revisão registrada — próxima data recalculada.');
+    renderRevisoes();
+  }));
+}
+
+/* ============================================================
+   19. VIEW: Redação
+   ============================================================ */
+let redacaoTab = 'cronograma';
+
+const ENEM_COMPETENCIAS = [
+  'Domínio da escrita formal da língua portuguesa',
+  'Compreender a proposta e aplicar conceitos de várias áreas para desenvolver o tema dentro da estrutura dissertativo-argumentativa',
+  'Selecionar e organizar argumentos e dados em defesa de um ponto de vista',
+  'Construir a argumentação com coesão e uso adequado de conectivos',
+  'Propor uma intervenção para o problema, com agente, ação, modo/meio, efeito e detalhamento, respeitando os direitos humanos',
+];
+const FUVEST_CRITERIOS = [
+  'Desenvolvimento do tema e organização do texto dissertativo-argumentativo (ou do gênero escolhido, a partir de 2026)',
+  'Coerência dos argumentos e articulação entre as partes do texto',
+  'Correção gramatical e adequação vocabular',
+];
+const REPERTOIRE_BANK = [
+  {cat:'Marco legal', items:['Constituição Federal, art. 196 — saúde como direito de todos e dever do Estado','Lei Orgânica da Saúde (Lei nº 8.080/1990) — princípios do SUS','Declaração Universal dos Direitos Humanos (1948), art. 25 — direito a um padrão de vida adequado, incluindo saúde']},
+  {cat:'Dados e instituições', items:['IBGE/PNAD — pesquisas sobre desigualdade social e acesso à saúde','OMS (Organização Mundial da Saúde) — relatórios sobre saúde pública global','Datasus/Ministério da Saúde — indicadores de saúde no Brasil']},
+  {cat:'Pensadores e conceitos', items:['Hannah Arendt — "banalidade do mal" e responsabilidade individual','Zygmunt Bauman — "modernidade líquida" e relações fragmentadas','Michel Foucault — biopoder e medicalização da sociedade','Paulo Freire — educação como prática da liberdade']},
+  {cat:'Fatos históricos coringa', items:['Criação do SUS (1988) como conquista da redemocratização','Pandemia de Covid-19 como marco de discussões sobre ciência e saúde pública','Movimento sanitarista brasileiro do início do século XX (Oswaldo Cruz)']},
+];
+
+function essayItemHtml(e){
+  const badgeColor = e.examType==='ENEM' ? 'var(--primary)' : 'var(--accent-deep)';
+  const isFuture = diffDays(todayStr(), e.date) >= 0;
+  return `<div class="block-row ${e.done?'done':''}">
+    <button class="check" data-action="toggleessay" data-date="${e.date}" title="${e.done?'Desmarcar':'Marcar como concluída'}">${e.done?'✓':''}</button>
+    <div class="block-info">
+      <div class="block-meta" style="margin-bottom:5px;">
+        <span class="badge badge-subj" style="background:${badgeColor}">${e.examType}</span>
+        <span class="badge badge-outline">${fmtDateLong(e.date)}${isFuture?'':' · passado'}</span>
+      </div>
+      <div class="block-topic" style="font-weight:500;">${e.theme}</div>
+      <textarea placeholder="Anotações / autoavaliação dessa redação..." data-action="essaynote" data-date="${e.date}" style="margin-top:8px;">${e.note||''}</textarea>
+    </div>
+  </div>`;
+}
+
+function renderRedacao(){
+  const root = document.getElementById('view-redacao');
+  root.innerHTML = `
+    <div class="tabs">
+      <button class="tabbtn ${redacaoTab==='cronograma'?'active':''}" data-action="redtab" data-t="cronograma">Cronograma de redação</button>
+      <button class="tabbtn ${redacaoTab==='guia'?'active':''}" data-action="redtab" data-t="guia">Guia & repertório</button>
+      <button class="tabbtn ${redacaoTab==='temas'?'active':''}" data-action="redtab" data-t="temas">Temas anteriores & apostas</button>
+    </div>
+    <div id="redacao-body"></div>
+  `;
+  root.querySelectorAll('[data-action="redtab"]').forEach(b=> b.addEventListener('click', ()=>{ redacaoTab=b.dataset.t; renderRedacao(); }));
+
+  const body = document.getElementById('redacao-body');
+
+  if(redacaoTab==='cronograma'){
+    if(STATE.essaySchedule.length===0){
+      body.innerHTML = `<div class="empty"><h3>Treino semanal de redação ainda não criado</h3>
+        <p>Um texto por semana (dia configurável em Ajustes), alternando estilo ENEM e FUVEST, com temas reais de provas anteriores e apostas para as próximas edições.</p>
+        <button class="btn btn-primary" data-action="genessay">Gerar cronograma de redação</button></div>`;
+      body.querySelector('[data-action="genessay"]').addEventListener('click', ()=>{ generateEssaySchedule(); renderRedacao(); showToast('Cronograma de redação criado!'); });
+      return;
+    }
+    const done = STATE.essaySchedule.filter(e=>e.done).length;
+    body.innerHTML = `
+      <div class="card">
+        <div class="section-head"><h2>Sua trilha de redações</h2>
+          <button class="btn btn-sm" data-action="genessay2">Recriar cronograma</button>
+        </div>
+        <div class="progress"><span style="width:${Math.round((done/STATE.essaySchedule.length)*100)}%"></span></div>
+        <p style="margin-top:8px;font-size:12.5px;">${done} de ${STATE.essaySchedule.length} redações concluídas</p>
+      </div>
+      <div class="card" style="margin-top:16px;">
+        ${STATE.essaySchedule.map(essayItemHtml).join('')}
+      </div>
+    `;
+    body.querySelector('[data-action="genessay2"]').addEventListener('click', ()=>{
+      if(confirm('Isso recria as datas/temas das redações ainda não concluídas. Continuar?')){ generateEssaySchedule(); renderRedacao(); showToast('Cronograma de redação atualizado.'); }
+    });
+    body.querySelectorAll('[data-action="toggleessay"]').forEach(b=> b.addEventListener('click', ()=>{
+      const item = STATE.essaySchedule.find(x=>x.date===b.dataset.date);
+      item.done = !item.done; saveState();
+      showToast(item.done?'Redação marcada como concluída!':'Desmarcada.');
+      renderRedacao();
+    }));
+    body.querySelectorAll('[data-action="essaynote"]').forEach(ta=> ta.addEventListener('blur', ()=>{
+      const item = STATE.essaySchedule.find(x=>x.date===ta.dataset.date);
+      item.note = ta.value; saveState();
+    }));
+  }
+
+  if(redacaoTab==='guia'){
+    body.innerHTML = `
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Critérios do ENEM (5 competências)</h3>
+          ${ENEM_COMPETENCIAS.map((c,i)=>`<p style="margin:6px 0;"><strong class="mono" style="color:var(--primary-deep);">C${i+1}</strong> · ${c}</p>`).join('')}
+        </div>
+        <div class="card">
+          <h3>Critérios da FUVEST (3 aspectos)</h3>
+          ${FUVEST_CRITERIOS.map((c,i)=>`<p style="margin:6px 0;"><strong class="mono" style="color:var(--accent-deep);">${i+1}</strong> · ${c}</p>`).join('')}
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <h3>Roteiro rápido para escrever</h3>
+        <p><strong>Introdução:</strong> contextualize o tema e já apresente sua tese (o ponto de vista que você vai defender).</p>
+        <p><strong>Desenvolvimento (1-2 parágrafos):</strong> um argumento por parágrafo, com repertório (dado, lei, citação ou fato histórico) + explicação de como ele sustenta sua tese.</p>
+        <p><strong>Conclusão:</strong> retome a tese e (no ENEM) apresente proposta de intervenção com agente, ação, modo/meio, efeito e detalhamento. Na FUVEST, sintetize sem propor intervenção.</p>
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <h3>Banco de repertório por categoria</h3>
+        ${REPERTOIRE_BANK.map(r=>`<div style="margin-bottom:12px;">
+          <div class="badge badge-outline" style="margin-bottom:6px;">${r.cat}</div>
+          ${r.items.map(it=>`<p style="margin:4px 0;font-size:13.3px;">• ${it}</p>`).join('')}
+        </div>`).join('')}
+      </div>
+    `;
+  }
+
+  if(redacaoTab==='temas'){
+    body.innerHTML = `
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Temas ENEM (últimos anos)</h3>
+          <table class="t"><thead><tr><th>Ano</th><th>Tema</th></tr></thead><tbody>
+            ${ENEM_THEMES_HISTORY.map(t=>`<tr><td class="mono">${t.year}</td><td>${t.theme}</td></tr>`).join('')}
+          </tbody></table>
+        </div>
+        <div class="card">
+          <h3>Temas FUVEST (últimos anos)</h3>
+          <table class="t"><thead><tr><th>Ano</th><th>Tema</th></tr></thead><tbody>
+            ${FUVEST_THEMES_HISTORY.map(t=>`<tr><td class="mono">${t.year}</td><td>${t.theme}</td></tr>`).join('')}
+          </tbody></table>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <h3>Possíveis temas para as próximas edições</h3>
+        <p style="font-size:12.5px;">Apostas baseadas no padrão histórico de cada banca — não são temas oficiais, apenas sugestões de treino.</p>
+        <table class="t"><thead><tr><th>Banca</th><th>Aposta de tema</th><th>Por quê</th></tr></thead><tbody>
+          ${POSSIBLE_FUTURE_THEMES.map(t=>`<tr><td><span class="badge badge-subj" style="background:${t.exam==='ENEM'?'var(--primary)':'var(--accent-deep)'}">${t.exam}</span></td><td>${t.theme}</td><td style="color:var(--ink-soft);font-size:12.3px;">${t.why}</td></tr>`).join('')}
+        </tbody></table>
+      </div>
+    `;
+  }
+}
+
+/* ============================================================
+   20. VIEW: Desempenho
+   ============================================================ */
+function renderDesempenho(){
+  const root = document.getElementById('view-desempenho');
+  if(STATE.schedule.length===0){
+    root.innerHTML = `<div class="empty"><h3>Ainda não há dados de desempenho</h3><p>Crie seu cronograma em Ajustes para começar a acompanhar seu progresso.</p></div>`;
+    return;
+  }
+  const totalTopics = allTopicIds().length;
+  const studied = Object.values(STATE.topics).filter(t=>t.status==='estudado').length;
+  const diffCounts = {1:0,2:0,3:0,4:0};
+  Object.values(STATE.topics).forEach(t=>{ if(t.status==='estudado' && t.difficulty) diffCounts[t.difficulty]++; });
+
+  const pastDays = STATE.schedule.filter(d=> dayHasBlocks(d) && (dayIsPast(d.date) || d.date===todayStr()));
+  const completedDays = pastDays.filter(dayIsComplete).length;
+  const dayRate = pastDays.length ? Math.round((completedDays/pastDays.length)*100) : 0;
+
+  const weeks = weeksInRange();
+  const weekResults = weeks.map(w=>({w, status:weekStatus(w)})).filter(x=>x.status!=='vazio' && x.status!=='em-andamento');
+  const weekSuccess = weekResults.filter(x=>x.status==='sucesso').length;
+
+  const months = monthsInRange();
+  const monthResults = months.map(m=>({m, status:monthStatus(m)})).filter(x=>x.status!=='vazio' && x.status!=='em-andamento');
+  const monthSuccess = monthResults.filter(x=>x.status==='sucesso').length;
+
+  const totalQuestions = Object.values(STATE.questionsLog).reduce((a,b)=>a+b,0);
+  const daysWithQuestions = Object.keys(STATE.questionsLog).filter(d=>STATE.questionsLog[d]>0).length;
+  const avgQuestions = daysWithQuestions ? Math.round(totalQuestions/daysWithQuestions) : 0;
+
+  const subjectStats = SUBJECTS.map(s=>{
+    const total = s.topics.length;
+    const done = s.topics.filter((t,i)=> STATE.topics[s.id+'__'+i]?.status==='estudado').length;
+    return {s, total, done};
+  });
+
+  // heatmap: dias do plano, cor pela taxa de conclusão do dia
+  const heatCells = STATE.schedule.map(d=>{
+    let cls='', title=fmtDateShort(d.date);
+    if(!dayHasBlocks(d)){ cls='style="background:transparent;border-style:dashed;"'; title+=' · descanso'; }
+    else if(d.date>todayStr()){ cls='style="opacity:.35;"'; title+=' · futuro'; }
+    else {
+      const done = d.blocks.filter(b=>b.done).length, tot=d.blocks.length;
+      const rate = tot? done/tot : 0;
+      const bg = rate===1 ? 'var(--primary)' : rate>0 ? 'var(--accent-soft)' : (d.date===todayStr()?'var(--bg-soft)':'var(--danger-soft)');
+      cls = `style="background:${bg};"`;
+      title += ` · ${done}/${tot} concluído`;
+    }
+    return `<div class="heat-cell" ${cls} title="${title}"></div>`;
+  }).join('');
+
+  root.innerHTML = `
+    <div class="grid grid-4">
+      <div class="card kpi"><div class="kpi-label">Progresso geral</div><div class="kpi-value">${Math.round((studied/totalTopics)*100)}%</div><div class="kpi-sub">${studied}/${totalTopics} assuntos</div></div>
+      <div class="card kpi"><div class="kpi-label">Dias 100% cumpridos</div><div class="kpi-value">${dayRate}%</div><div class="kpi-sub">${completedDays}/${pastDays.length} dias já passados</div></div>
+      <div class="card kpi"><div class="kpi-label">Semanas sem falhar</div><div class="kpi-value">${weekSuccess}<span style="font-size:16px;color:var(--ink-faint)">/${weekResults.length}</span></div><div class="kpi-sub">semanas concluídas</div></div>
+      <div class="card kpi"><div class="kpi-label">Meses sem falhar</div><div class="kpi-value">${monthSuccess}<span style="font-size:16px;color:var(--ink-faint)">/${monthResults.length}</span></div><div class="kpi-sub">meses concluídos</div></div>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:16px;align-items:start;">
+      <div class="card">
+        <h3>Progresso por matéria</h3>
+        ${subjectStats.map(x=>`<div class="bar-row">
+          <div class="bar-label">${x.s.name}</div>
+          <div class="bar-track"><div class="bar-fill" style="width:${Math.round((x.done/x.total)*100)}%;background:${x.s.color}"></div></div>
+          <div class="bar-num">${x.done}/${x.total}</div>
+        </div>`).join('')}
+      </div>
+      <div class="card">
+        <h3>Distribuição de dificuldade</h3>
+        ${[1,2,3,4].map(l=>`<div class="bar-row">
+          <div class="bar-label">${DIFF_LABELS[l]}</div>
+          <div class="bar-track"><div class="bar-fill" style="width:${studied? Math.round((diffCounts[l]/studied)*100):0}%;background:${DIFF_COLORS[l]}"></div></div>
+          <div class="bar-num">${diffCounts[l]}</div>
+        </div>`).join('')}
+        <p style="font-size:12px;margin-top:10px;">Assuntos marcados como "difícil" ou "muito difícil" voltam mais rápido na fila de Revisões.</p>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px;">
+      <div class="section-head"><h2>Questões</h2></div>
+      <div class="grid grid-3">
+        <div class="kpi"><div class="kpi-label">Total resolvidas</div><div class="kpi-value" style="font-size:24px;">${totalQuestions}</div></div>
+        <div class="kpi"><div class="kpi-label">Média por dia ativo</div><div class="kpi-value" style="font-size:24px;">${avgQuestions}</div></div>
+        <div class="kpi"><div class="kpi-label">Meta diária</div><div class="kpi-value" style="font-size:24px;">${STATE.config.questionsGoal}</div></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px;">
+      <div class="section-head"><h2>Mapa do período</h2><p>Cada quadrado é um dia do seu plano</p></div>
+      <div class="heatmap">${heatCells}</div>
+      <div class="legend-row" style="margin-top:12px;">
+        <span class="legend-item"><span class="legend-dot" style="background:var(--primary)"></span>Dia concluído</span>
+        <span class="legend-item"><span class="legend-dot" style="background:var(--accent-soft)"></span>Parcial</span>
+        <span class="legend-item"><span class="legend-dot" style="background:var(--danger-soft)"></span>Não cumprido</span>
+        <span class="legend-item"><span class="legend-dot" style="background:var(--bg-soft);border:1px dashed var(--line-strong)"></span>Descanso</span>
+      </div>
+    </div>
+  `;
+}
+
+/* ============================================================
+   21. VIEW: Notas de corte & Dicas
+   ============================================================ */
+function renderNotas(){
+  const root = document.getElementById('view-notas');
+  root.innerHTML = `
+    <div class="card">
+      <div class="section-head"><h2>Notas de corte de referência</h2><p>Pesquisadas em junho/2026 — cada edição tem uma nota diferente, use como referência de esforço, não como alvo exato</p></div>
+
+      <h3 style="margin-top:6px;">FUVEST 2026 (edição mais recente já realizada) — Ciências Biomédicas, ICB-USP (São Paulo)</h3>
+      <table class="t">
+        <thead><tr><th>Modalidade</th><th>Nota de corte 1ª fase</th></tr></thead>
+        <tbody>
+          <tr class="highlight"><td>Ampla Concorrência</td><td class="mono">${CUTOFF_FUVEST_2026_BIOMED.cortes.AC} pontos</td></tr>
+          <tr><td>Escola Pública</td><td class="mono">${CUTOFF_FUVEST_2026_BIOMED.cortes.EP} pontos</td></tr>
+          <tr><td>Escola Pública — PPI</td><td class="mono">${CUTOFF_FUVEST_2026_BIOMED.cortes.PPI} pontos</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:12.3px;margin-top:8px;">Escala: ${CUTOFF_FUVEST_2026_BIOMED.escala} · ${CUTOFF_FUVEST_2026_BIOMED.vagas} vagas, ${CUTOFF_FUVEST_2026_BIOMED.inscritos} inscritos, ${CUTOFF_FUVEST_2026_BIOMED.convocados2fase} convocados para a 2ª fase (${CUTOFF_FUVEST_2026_BIOMED.candPorVaga} candidatos por vaga). Para comparação, Medicina (o curso mais concorrido) teve corte de ${CUTOFF_FUVEST_2026_MED.cortes.AC} pontos na ampla concorrência.</p>
+
+      <h3 style="margin-top:18px;">SISU/ENEM 2025 — Biomedicina, UNIFESP (campus São Paulo)</h3>
+      <table class="t">
+        <thead><tr><th>Modalidade</th><th>Nota de corte</th></tr></thead>
+        <tbody>
+          <tr class="highlight"><td>Ampla Concorrência</td><td class="mono">${CUTOFF_SISU_2025_UNIFESP_BIOMED.AC} pontos</td></tr>
+          <tr><td>Modalidade específica (LT)</td><td class="mono">${CUTOFF_SISU_2025_UNIFESP_BIOMED.LT} pontos</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:12.3px;margin-top:8px;">Escala: ${CUTOFF_SISU_2025_UNIFESP_BIOMED.escala}. Essa foi a maior nota de corte de toda a Unifesp em 2025 — mais alta até que Direito.</p>
+      <p style="font-size:12.3px;">A nota de corte da FUVEST 2027 (a que você vai prestar) só sai depois da 1ª fase, em novembro/dezembro de 2026 — os valores acima são das edições mais recentes já realizadas, para você calibrar o nível de esforço necessário.</p>
+    </div>
+
+    <div class="card" style="margin-top:16px;">
+      <div class="section-head"><h2>Calendário oficial 2026/2027</h2></div>
+      <table class="t">
+        <thead><tr><th>Vestibular</th><th>Etapa</th><th>Data</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">ENEM</td><td>Provas (1º e 2º dia)</td><td>${fmtDateLong(EXAM_DATES.enemDia1)} e ${fmtDateLong(EXAM_DATES.enemDia2)} de 2026</td></tr>
+          <tr><td class="mono">ENEM</td><td>Gabarito oficial</td><td>até ${fmtDateLong(EXAM_DATES.enemGabarito)} de 2026</td></tr>
+          <tr><td class="mono">FUVEST</td><td>Fim das inscrições</td><td>${fmtDateLong(EXAM_DATES.fuvestInscricaoFim)} de 2026</td></tr>
+          <tr><td class="mono">FUVEST</td><td>1ª fase</td><td>${fmtDateLong(EXAM_DATES.fuvestFase1)} de 2026</td></tr>
+          <tr><td class="mono">FUVEST</td><td>Convocação 2ª fase</td><td>${fmtDateLong(EXAM_DATES.fuvestConvocacaoFase2)} de 2026</td></tr>
+          <tr><td class="mono">FUVEST</td><td>2ª fase</td><td>${fmtDateLong(EXAM_DATES.fuvestFase2Dia1)} e ${fmtDateLong(EXAM_DATES.fuvestFase2Dia2)} de 2026</td></tr>
+          <tr><td class="mono">FUVEST</td><td>1ª chamada (resultado)</td><td>${fmtDateLong(EXAM_DATES.fuvestChamada1)} de 2027</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:12px;margin-top:8px;">Na FUVEST, o 2º dia da 2ª fase para Ciências Biomédicas cobra Biologia, Física, Matemática e Química — reforce essas quatro disciplinas na reta final.</p>
+    </div>
+
+    <div class="card" style="margin-top:16px;">
+      <div class="section-head"><h2>Dicas de estudo</h2></div>
+      <div class="grid grid-2">
+        ${STUDY_TIPS.map(t=>`<p style="font-size:13.4px;background:var(--bg-soft);border-radius:10px;padding:11px 13px;margin:0;">💡 ${t}</p>`).join('')}
+      </div>
+    </div>
+  `;
+}
+
+/* ============================================================
+   22. VIEW: Ajustes (Config)
+   ============================================================ */
+function renderConfig(){
+  const root = document.getElementById('view-config');
+  const c = STATE.config;
+  root.innerHTML = `
+    <div class="card">
+      <div class="section-head"><h2>Período do cronograma</h2><p>Ajuste sempre que precisar — o que já foi estudado não se perde</p></div>
+      <div class="field-row">
+        <div class="field"><label class="field-label">Início</label><input type="date" id="cfg-start" value="${c.startDate}"></div>
+        <div class="field"><label class="field-label">Término</label><input type="date" id="cfg-end" value="${c.endDate}"></div>
+      </div>
+      <div class="field">
+        <label class="field-label">Horas de estudo por dia: <span id="hours-out" class="mono">${c.dailyHours}h</span></label>
+        <input type="range" id="cfg-hours" min="1" max="2" step="0.5" value="${c.dailyHours}">
+      </div>
+      <div class="field">
+        <label class="field-label">Dias de descanso (sem estudo novo)</label>
+        <div class="chipset" id="cfg-restdays">
+          ${WEEKDAY_SHORT.map((w,i)=>`<button type="button" class="chip ${c.restDays.includes(i)?'on':''}" data-wd="${i}">${w}</button>`).join('')}
+        </div>
+      </div>
+      <div class="divider"></div>
+      <button class="btn btn-primary" id="cfg-apply">Salvar e gerar/atualizar cronograma</button>
+      <span style="font-size:12px;color:var(--ink-faint);margin-left:10px;">Assuntos já marcados como estudados continuam estudados.</span>
+    </div>
+
+    <div class="card" style="margin-top:16px;">
+      <div class="section-head"><h2>Metas diárias</h2></div>
+      <div class="field">
+        <label class="field-label">Meta de questões por dia: <span id="qgoal-out" class="mono">${c.questionsGoal}</span></label>
+        <input type="range" id="cfg-qgoal" min="10" max="20" step="1" value="${c.questionsGoal}">
+      </div>
+      <div class="field" style="max-width:280px;">
+        <label class="field-label">Dia da semana para treino de redação</label>
+        <select id="cfg-essayday">
+          ${WEEKDAY_NAMES.map((w,i)=>`<option value="${i}" ${c.essayWeekday===i?'selected':''}>${w}</option>`).join('')}
+        </select>
+      </div>
+      <button class="btn" id="cfg-savegoals">Salvar metas</button>
+    </div>
+
+    <div class="card" style="margin-top:16px;">
+      <div class="section-head"><h2>Datas dos vestibulares</h2><p>Pré-preenchidas com o calendário oficial (jun/2026) — edite se houver alteração</p></div>
+      <div class="field-row">
+        <div class="field"><label class="field-label">ENEM — 1º dia de prova</label><input type="date" id="cfg-enem" value="${c.enemDate}"></div>
+        <div class="field"><label class="field-label">FUVEST — 1ª fase</label><input type="date" id="cfg-fuvest" value="${c.fuvestDate}"></div>
+      </div>
+      <button class="btn" id="cfg-savedates">Salvar datas</button>
+    </div>
+
+    <div class="card" style="margin-top:16px;border-color:var(--danger-soft);">
+      <div class="section-head"><h2>Zona de risco</h2></div>
+      <p style="font-size:13px;">Isso apaga todo o progresso salvo (assuntos estudados, revisões, redações e cronograma) e recomeça do zero.</p>
+      <button class="btn btn-danger" id="cfg-reset">Apagar todos os dados</button>
+    </div>
+  `;
+
+  const hoursInput = document.getElementById('cfg-hours');
+  hoursInput.addEventListener('input', ()=>{ document.getElementById('hours-out').textContent = hoursInput.value+'h'; });
+  const qInput = document.getElementById('cfg-qgoal');
+  qInput.addEventListener('input', ()=>{ document.getElementById('qgoal-out').textContent = qInput.value; });
+
+  document.querySelectorAll('#cfg-restdays .chip').forEach(chip=>{
+    chip.addEventListener('click', ()=> chip.classList.toggle('on'));
+  });
+
+  document.getElementById('cfg-apply').addEventListener('click', ()=>{
+    const start = document.getElementById('cfg-start').value;
+    const end = document.getElementById('cfg-end').value;
+    if(!start || !end || diffDays(start,end) < 0){ showToast('Confira as datas: o término precisa ser depois do início.'); return; }
+    c.startDate = start; c.endDate = end;
+    c.dailyHours = Number(hoursInput.value);
+    c.restDays = Array.from(document.querySelectorAll('#cfg-restdays .chip.on')).map(x=>Number(x.dataset.wd));
+    saveState();
+    generateSchedule();
+    generateEssaySchedule();
+    cronoWeekStart = null;
+    showToast('Cronograma atualizado!');
+    goTo('cronograma');
+  });
+
+  document.getElementById('cfg-savegoals').addEventListener('click', ()=>{
+    c.questionsGoal = Number(qInput.value);
+    c.essayWeekday = Number(document.getElementById('cfg-essayday').value);
+    saveState();
+    generateEssaySchedule();
+    showToast('Metas salvas!');
+    renderConfig();
+  });
+
+  document.getElementById('cfg-savedates').addEventListener('click', ()=>{
+    c.enemDate = document.getElementById('cfg-enem').value;
+    c.fuvestDate = document.getElementById('cfg-fuvest').value;
+    saveState();
+    renderTopbar();
+    showToast('Datas atualizadas!');
+  });
+
+  document.getElementById('cfg-reset').addEventListener('click', ()=>{
+    if(confirm('Tem certeza? Isso apaga TODO o progresso salvo e não pode ser desfeito.')){
+      if(confirm('Confirma mais uma vez: apagar tudo e recomeçar do zero?')){
+        STATE = defaultState();
+        saveState();
+        cronoWeekStart = null; expandedBlocks = new Set();
+        showToast('Tudo foi reiniciado.');
+        goTo('painel');
+      }
+    }
+  });
+}
+
+/* ============================================================
+   23. Bootstrap
+   ============================================================ */
+async function init(){
+  await loadState();
+  buildNav();
+  renderTopbar();
+  renderView('painel');
+  updateStreakMini();
+}
+
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
